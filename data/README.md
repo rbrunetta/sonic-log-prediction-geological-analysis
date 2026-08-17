@@ -1,37 +1,55 @@
-# Data Directory
+# Data
 
-## 📂 Estrutura
+## Structure
 
-- `raw/` - Dados originais, nunca modificados
-- `processed/` - Dados processados e prontos para uso
+```
+data/
+├── raw/
+│   ├── LAS/                        # Original LAS files (27 wells) — source: ANP public database
+│   ├── directionals/
+│   │   └── directional_wells.csv   # Directional survey data (measured depth, inclination, azimuth)
+│   ├── well_coordinates.csv        # Surface coordinates (latitude, longitude) for each well
+│   └── well_coordinates.qmd        # QGIS project file for spatial visualization
+│
+├── processed/
+│   ├── wells_iqr_with_lithology.csv   # Main dataset — 27 wells, ~232k samples (IQR-filtered + lithology)
+│   └── wells_iqr_with_lithology.zip   # Compressed version of the main dataset
+│
+├── formations.csv                  # Stratigraphic intervals (top/base depth) per well
+└── annotations/                    # Per-well interpretive notes in JSON format
+```
 
-## 📊 Datasets
+## Main Dataset — `wells_iqr_with_lithology.csv`
 
-### raw/
-- Coloque aqui os dados brutos originais
-- **Nunca modifique esses arquivos!**
+| Field | Unit | Description |
+|---|---|---|
+| `Well_Name` | — | Well identifier |
+| `DEPTH` | m | Measured depth |
+| `GR` | API | Gamma Ray |
+| `RT90` | ohm·m | Deep resistivity |
+| `RHOB` | g/cm³ | Bulk density |
+| `NPHI` | pu | Neutron porosity |
+| `DT` | µs/ft | Compressional sonic log — **target variable** |
+| `Lithology` | — | Interpreted lithology class |
 
-### processed/
-- `wells.csv` - Dados sem filtro IQR aplicado
-- `wells_iqr.csv` - Dados com filtro IQR aplicado
+Depth range: ~2,000–6,000 m. Dominant lithology: 83% shale.
 
-## 🔄 Processamento
+## Raw LAS Files
 
-Para gerar os dados processados a partir dos raw, veja:
-- `notebooks/01_exploratory_analysis.ipynb`
+Source: [ANP public well database](https://reate.cprm.gov.br/anp/) (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis). Files follow the LAS 2.0 standard. Do not modify these files.
 
-## 📝 Descrição dos Dados
+## Processing Pipeline
 
-[Descreva aqui suas features:]
+Raw LAS → processed dataset is reproduced by running notebooks in order:
 
-- **DEPT**: Profundidade (m)
-- **GR**: Raios Gama (API)
-- **RHOB**: Densidade (g/cm³)
-- **NPHI**: Porosidade Neutrônica (fração)
-- **DT**: Perfil Sônico - TARGET (µs/ft)
-- ... [adicione outras features]
+```
+01_exploratory_analysis.ipynb   → IQR filtering, curve standardization
+03_lithology_integration.ipynb  → lithology classification integration
+```
 
-## ⚠️ Observações
+Output: `processed/wells_iqr_with_lithology.csv`
 
-- Os dados com IQR têm lacunas devido à remoção de outliers
-- Para detalhes sobre o preprocessamento, consulte a documentação
+## Notes
+
+- `processed/bkp/` and `raw/bkp/` are excluded from version control (see `.gitignore`)
+- Intermediate files (`wells_data.csv`, `wells_no_iqr.csv`, `wells_iqr.csv`) are also excluded — reproducible from notebooks
