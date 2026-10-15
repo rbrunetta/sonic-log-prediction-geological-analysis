@@ -66,7 +66,7 @@ results/mlp/history/
 bkp/
 sonic_ml_utils/bkp/
 docs/
-scripts/
+scripts/manuscript_edit/
 tests/
 
 REESTRUTURACAO_PROJETO.md
@@ -86,3 +86,36 @@ notebooks/pt-br/
 *.tmp
 *.bak
 *.log
+
+# ── REVISION (R1/R2) ─────────────────────────────────────────────────────────
+# Manuscript, supplementary and response letters (under review; not public)
+manuscript/
+Claude outputs/
+
+# Local launchers with machine-specific paths and temporary files
+scripts/revision/*.bat
+scripts/revision/*.tmp.*
+
+# Internal working log
+results/revision/LOG_revisao.md
+
+# Heavy intermediates in results/revision (reproducible with scripts/revision;
+# per-sample predictions are archived on Zenodo, except the XGBoost 3-seed mean)
+results/revision/*_smoke/
+results/revision/*/wells/
+results/revision/*/*_predictions.csv
+!results/revision/final/nested_xgb_3seeds/*_predictions.csv
+results/revision/dt_audit/dt_interpolation_mask.csv
+results/revision/final/figures_nested/
+
+# Local-only files
+data/annotations/litologia.zip
+
+# Keep the frozen environment of the revision scripts (otherwise caught by *.txt)
+!scripts/revision/requirements_geo_freeze.txt
+
+# Local archive (nothing here is deleted; kept out of the repository)
+archive/
+
+# Cloud-sync temporary files
+*.terabox.uploading.cfg

@@ -1,0 +1,20 @@
+quantity,recomputed,notebook_13b_printed,tolerance,status
+H1 rho depth x MAE,-0.6758893280632412,-0.676,0.0006,OK
+H1 p depth x MAE,0.0004002907361379227,0.0004,6e-05,OK
+N x MAE rho,-0.44960474308300397,-0.45,0.0006,OK
+N x MAE p,0.031363353053877704,0.0314,6e-05,OK
+depth x N rho,0.3616600790513834,0.362,0.0006,OK
+depth x N p,0.08994509168798813,0.0899,6e-05,OK
+"partial rho, notebook 13b version (residuals)",-0.5484189723320158,-0.548,0.0006,OK
+"partial p, notebook 13b version (residuals)",0.0067373110020978195,0.0067,6e-05,OK
+H6 rho,-0.01932550506858594,-0.0193,6e-05,OK
+DT std x R2 rho,0.438949938949939,0.439,0.0006,OK
+DT std x R2 p,0.021987568550724697,0.022,6e-05,OK
+H7 U,59.0,59.0,0.05,OK
+H7 p,0.4463579898362507,0.4464,6e-05,OK
+H7 mean R2 vertical,0.8009687838340434,0.801,6e-05,OK
+H7 mean R2 directional,0.7591574496788558,0.7592,6e-05,OK
+1069 rho RHOB x error (manuscript 4.2),-0.6479686324606999,-0.648,0.0006,OK
+1069 rho NPHI x error (manuscript 4.2),0.46703206076930465,0.467,0.0006,OK
+"H1 well level rho, single-search R2 (first submission)",0.4078144078144078,0.408,0.0006,OK
+"H1 well level p, single-search R2 (first submission)",0.034722403218748164,0.0347,6e-05,OK

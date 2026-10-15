@@ -1,0 +1,4 @@
+comparison,n_a,n_b,mean_a,mean_b,delta,MWU_p,perm_p,min_detectable_diff_80%power
+vertical(<=5 + no survey) vs directional(>20) [manuscript],19,5,0.801,0.7592,0.0418,0.4464,0.6009,0.2065
+"vertical(<=5, with survey) vs directional(>20)",13,5,0.7818,0.7592,0.0226,0.5663,0.7922,0.2377
+vertical(<=5 + no survey) vs all deviated(>5),19,8,0.801,0.7739,0.027,0.3074,0.6566,0.164

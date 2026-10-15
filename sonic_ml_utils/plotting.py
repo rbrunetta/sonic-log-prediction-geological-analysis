@@ -985,6 +985,7 @@ def plot_well_petrophysical_log(
     formation_colors=None,
     lithology_colors=None,
     save_path=None,
+    lang='en',
 ):
     """
     Six-panel diagnostic figure for a single well.
@@ -1007,6 +1008,29 @@ def plot_well_petrophysical_log(
     lithology_colors  : dict or None — overrides default LITHO_COLORS palette
     save_path         : str or Path or None — if provided, saves figure here
     """
+    _PT = {
+        'Depth [m]': 'Profundidade [m]', 'Formation': 'Formação',
+        'Gamma Ray': 'Raios Gama', 'Density': 'Densidade',
+        'Neutron Porosity': 'Porosidade Neutrônica',
+        'GR\nnot available': 'GR\nindisponível', 'RHOB\nnot available': 'RHOB\nindisponível',
+        'NPHI\nnot available': 'NPHI\nindisponível', 'DT\nnot available': 'DT\nindisponível',
+        'Measured DT': 'DT Medido', 'Predicted DT': 'DT Predito',
+        'Measured vs Predicted DT': 'DT Medido vs Predito',
+        'Mean per bin (100m)': 'Média por bin (100 m)',
+        'Absolute Error [µs/ft]': 'Erro Absoluto [µs/ft]',
+        'Error by Lithology': 'Erro por Litologia',
+        'Petrophysical Logs + Measured vs Predicted DT + Error': 'Perfis Petrofísicos + DT Medido vs Predito + Erro',
+        'Saved': 'Salvo',
+    }
+    _LITH_PT = {'shale': 'Folhelho', 'marl': 'Marga', 'calcilutite': 'Calcilutito',
+                'sandstone': 'Arenito', 'igneous': 'Ígnea', 'limestone': 'Calcário',
+                'siltstone': 'Siltito', 'mudstone': 'Lamito', 'diamictite': 'Diamictito',
+                'conglomerate': 'Conglomerado', 'breccia': 'Brecha',
+                'conglomeratic sandstone': 'Arenito conglomerático',
+                'claystone': 'Argilito', 'dolomite': 'Dolomito'}
+    T = (lambda t: _PT.get(t, t)) if lang == 'pt' else (lambda t: t)
+    TL = (lambda t: _LITH_PT.get(t.lower(), t)) if lang == 'pt' else (lambda t: t)
+
     fc = formation_colors if formation_colors is not None else FORMATION_COLORS
     lc = lithology_colors if lithology_colors is not None else LITHO_COLORS
 
@@ -1055,7 +1079,7 @@ def plot_well_petrophysical_log(
 
     ax_form.set_xlim(0, 1)
     ax_form.set_xticks([])
-    ax_form.set_ylabel('Depth [m]', fontsize=11)
+    ax_form.set_ylabel(T('Depth [m]'), fontsize=11)
     ax_form.set_title('Fm.', fontsize=8)
     form_handles = [
         mpatches.Patch(color=fc.get(r['formation'], '#BDC3C7'),
@@ -1065,14 +1089,14 @@ def plot_well_petrophysical_log(
     ]
     ax_form.legend(handles=form_handles, loc='lower left',
                    fontsize=5.5, framealpha=0.9,
-                   title='Formation', title_fontsize=6)
+                   title=T('Formation'), title_fontsize=6)
 
     # ── Panel 2: GR ───────────────────────────────────────────────────────────
     if 'GR' in sub.columns:
         _add_form_background(ax_gr)
         ax_gr.plot(sub['GR'], sub[depth_col], color='#5D6D7E', lw=0.8, alpha=0.85)
         ax_gr.set_xlabel('GR\n[API]', fontsize=9)
-        ax_gr.set_title('Gamma Ray', fontsize=9)
+        ax_gr.set_title(T('Gamma Ray'), fontsize=9)
         ax_gr.set_xlim(0, 200)
         ax_gr.grid(alpha=0.25)
     else:
@@ -1084,7 +1108,7 @@ def plot_well_petrophysical_log(
         _add_form_background(ax_rhob)
         ax_rhob.plot(sub['RHOB'], sub[depth_col], color='#8B0000', lw=0.8, alpha=0.85)
         ax_rhob.set_xlabel('RHOB\n[g/cm³]', fontsize=9)
-        ax_rhob.set_title('Density', fontsize=9)
+        ax_rhob.set_title(T('Density'), fontsize=9)
         ax_rhob.set_xlim(1.5, 3.0)
         ax_rhob.grid(alpha=0.25)
     else:
@@ -1096,7 +1120,7 @@ def plot_well_petrophysical_log(
         _add_form_background(ax_nphi)
         ax_nphi.plot(sub['NPHI'], sub[depth_col], color='#2471A3', lw=0.8, alpha=0.85)
         ax_nphi.set_xlabel('NPHI\n[pu]', fontsize=9)
-        ax_nphi.set_title('Neutron Porosity', fontsize=9)
+        ax_nphi.set_title(T('Neutron Porosity'), fontsize=9)
         ax_nphi.set_xlim(80, 0)   # reversed axis (standard petrophysical convention)
         ax_nphi.grid(alpha=0.25)
     else:
@@ -1108,13 +1132,13 @@ def plot_well_petrophysical_log(
         _add_form_background(ax_dt)
         if 'DT_real' in sub.columns:
             ax_dt.plot(sub['DT_real'], sub[depth_col],
-                       color='black', lw=0.9, alpha=0.85, label='Measured DT')
+                       color='black', lw=0.9, alpha=0.85, label=T('Measured DT'))
         if 'DT_pred' in sub.columns:
             ax_dt.plot(sub['DT_pred'], sub[depth_col],
                        color='crimson', lw=0.9, alpha=0.75,
-                       linestyle='--', label='Predicted DT')
+                       linestyle='--', label=T('Predicted DT'))
         ax_dt.set_xlabel('DT\n[µs/ft]', fontsize=9)
-        ax_dt.set_title('Measured vs Predicted DT', fontsize=9)
+        ax_dt.set_title(T('Measured vs Predicted DT'), fontsize=9)
         ax_dt.legend(fontsize=7, loc='lower right', framealpha=0.85)
         ax_dt.grid(alpha=0.25)
     else:
@@ -1129,7 +1153,7 @@ def plot_well_petrophysical_log(
             color = lc.get(str(lith).lower().strip(), FALLBACK_COLOR)
             ax_err.scatter(s[error_col], s[depth_col],
                            color=color, alpha=0.4, s=6,
-                           label=str(lith).replace('_', ' ').capitalize(),
+                           label=TL(str(lith).replace('_', ' ').capitalize()),
                            zorder=2)
     else:
         ax_err.scatter(sub[error_col], sub[depth_col],
@@ -1142,25 +1166,25 @@ def plot_well_petrophysical_log(
              .rename(columns={error_col: '_mae_mean'}))
     ax_err.plot(trend['_mae_mean'], trend['_depth_bin'],
                 color='black', lw=2, linestyle='--',
-                label='Mean per bin (100m)', zorder=5)
+                label=T('Mean per bin (100m)'), zorder=5)
 
     ax_err.set_ylim(depth_max + 20, depth_min - 20)
-    ax_err.set_xlabel('Absolute Error [µs/ft]', fontsize=10)
-    ax_err.set_title('Error by Lithology', fontsize=9)
+    ax_err.set_xlabel(T('Absolute Error [µs/ft]'), fontsize=10)
+    ax_err.set_title(T('Error by Lithology'), fontsize=9)
     ax_err.legend(fontsize=7, loc='lower right', framealpha=0.85)
     ax_err.grid(alpha=0.25)
 
     r2_str = f'{r2_well:.3f}' if not np.isnan(r2_well) else 'N/A'
     fig.suptitle(
         f'{well_name}\n'
-        f'Petrophysical Logs + Measured vs Predicted DT + Error  (R²={r2_str})',
+        f'{T("Petrophysical Logs + Measured vs Predicted DT + Error")}  (R²={r2_str})',
         fontsize=11, fontweight='bold', y=1.01
     )
     plt.tight_layout()
 
     if save_path is not None:
         fig.savefig(save_path, dpi=150, bbox_inches='tight')
-        print(f'Saved: {save_path}')
+        print(f'{T("Saved")}: {save_path}')
 
     plt.show()
     plt.close(fig)

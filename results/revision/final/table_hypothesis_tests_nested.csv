@@ -1,0 +1,17 @@
+test,in_multiple_testing_family,statistic,p_exact,n,note,p_holm,q_BH,significant_after_BH_0.05,backend
+"H1 depth-bin level, Spearman (MAE vs depth)",True,-0.6758893280632412,0.0004002907361379227,23,,0.0016011629445516907,0.0008005814722758454,True,scipy 1.13.1
+"H1 depth-bin level, partial Spearman (controlling N)",True,-0.6163626015524531,0.00225287853394367,23,rank-based partial Spearman (Pearson partial correlation of ranks); df=20,0.006758635601831009,0.0033793178009155047,True,scipy 1.13.1
+"(info) N x MAE, Spearman",False,-0.44960474308300397,0.031363353053877704,23,,,,False,scipy 1.13.1
+"(info) depth x N, Spearman",False,0.3616600790513834,0.08994509168798813,23,,,,False,scipy 1.13.1
+"(info) partial, notebook 13b version (Spearman of residuals of regressions on raw N)",False,-0.5484189723320158,0.0067373110020978195,23,kept only to document the first computation; not used in the manuscript,,,False,scipy 1.13.1
+"(info) H1 well level, top of logged interval (min DEPTH) vs R2",False,-0.05372405372405373,0.7901306090134299,27,,,,False,scipy 1.13.1
+"(info) H1 well level, bottom of logged interval (max DEPTH) vs R2",False,0.15448023382545936,0.4416821546665174,27,,,,False,scipy 1.13.1
+"(info) H1 well level, mean depth vs R2",False,-0.04151404151404151,0.8371078121597078,27,,,,False,scipy 1.13.1
+"(info) H1 well level, top of mapped formation interval vs R2",False,0.4053724053724054,0.03592970163365145,27,,,,False,scipy 1.13.1
+"H1 well level, Spearman (top of mapped formation interval vs R2)",True,0.4053724053724054,0.03592970163365145,27,exploratory; top = smallest depth_start in data/formations.csv,0.0718594032673029,0.04311564196038174,True,scipy 1.13.1
+"(info) H1 well level, same, single-search R2",False,0.4078144078144078,0.034722403218748164,27,reproduces the value printed in the first submission,,,False,scipy 1.13.1
+"H3 well 1069, Spearman RHOB x error",True,-0.6479686324606999,0.0,10602, p underflows float64 (< 1e-300),0.0,0.0,True,scipy 1.13.1
+"(info) well 1069, Spearman NPHI x error",False,0.46703206076930465,0.0,10602, p underflows float64 (< 1e-300),,,False,scipy 1.13.1
+"H6 sample level, Spearman (thickness vs error)",True,-0.01932550506858594,1.3336011199901721e-20,231815,samples are serially correlated within wells: p is not interpretable as independent evidence,6.668005599950861e-20,4.000803359970516e-20,True,scipy 1.13.1
+H7 Mann-Whitney U (vertical vs directional),True,59.0,0.4463579898362507,24,"n_vertical=19, n_directional=5, mean R2 0.8010 vs 0.7592",0.4463579898362507,0.4463579898362507,False,scipy 1.13.1
+"(info) DT std x R2 across wells, Spearman",False,0.438949938949939,0.021987568550724697,27,,,,False,scipy 1.13.1

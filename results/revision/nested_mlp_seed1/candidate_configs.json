@@ -1,0 +1,77 @@
+[
+  {
+    "name": "paper_cfg",
+    "hidden": [
+      64,
+      32,
+      16
+    ],
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 1024
+  },
+  {
+    "name": "mlp_1",
+    "hidden": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "dropout": 0.3,
+    "lr": 0.0007491005550214544,
+    "weight_decay": 0.0,
+    "batch_size": 1024
+  },
+  {
+    "name": "mlp_2",
+    "hidden": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "dropout": 0.2,
+    "lr": 0.0019041054683436582,
+    "weight_decay": 0.0,
+    "batch_size": 1024
+  },
+  {
+    "name": "mlp_3",
+    "hidden": [
+      128,
+      64,
+      32,
+      16
+    ],
+    "dropout": 0.1,
+    "lr": 0.0004528918655532906,
+    "weight_decay": 0.0001,
+    "batch_size": 1024
+  },
+  {
+    "name": "mlp_4",
+    "hidden": [
+      128,
+      64,
+      32
+    ],
+    "dropout": 0.1,
+    "lr": 0.0012621617414674319,
+    "weight_decay": 0.0001,
+    "batch_size": 1024
+  },
+  {
+    "name": "mlp_5",
+    "hidden": [
+      128,
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "lr": 0.0029505966986873764,
+    "weight_decay": 1e-05,
+    "batch_size": 1024
+  }
+]

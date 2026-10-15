@@ -1,0 +1,10 @@
+Network,Step,R2_mean,R2_median,Seed_values,Seed_SD_of_mean
+MLP,1 Published (no target scaling),0.6955875888846133,0.7701060616583417,,
+MLP,"2 Re-implementation, published config, no scaling",0.6345793727932458,0.7686601960990962,,
+MLP,3 + target scaling (published config),0.7555147935733676,0.8029566326689876,,
+MLP,"4 + nested search (3 seeds, mean)",0.7685234705255194,0.8108582467143157,"0.7687, 0.7588, 0.7781",0.009635931326272868
+CNN,1 Published (no target scaling),0.6763594475256727,0.7538217875326585,,
+CNN,"2 Re-implementation, published config, no scaling",0.6954176599272827,0.7731067537741106,,
+CNN,3 + target scaling (published config),0.7774165679229296,0.8250446892518104,,
+CNN,"4 + nested search (3 seeds, mean)",0.7914678902664681,0.8302411732717175,"0.7974, 0.7784, 0.7985",0.011287408517177558
+Reference,"XGBoost nested (3 seeds, mean)",0.7929601537479475,0.8218978144927753,,

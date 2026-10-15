@@ -1,0 +1,104 @@
+[
+  {
+    "name": "paper_cfg",
+    "window": 11,
+    "filters": [
+      64,
+      128
+    ],
+    "kernel": 3,
+    "fc": [
+      64,
+      32
+    ],
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "batch_size": 1024
+  },
+  {
+    "name": "cnn_1",
+    "window": 17,
+    "filters": [
+      128,
+      256
+    ],
+    "kernel": 5,
+    "fc": [
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "lr": 0.0007491005550214544,
+    "weight_decay": 0.0,
+    "batch_size": 1024
+  },
+  {
+    "name": "cnn_2",
+    "window": 17,
+    "filters": [
+      128,
+      256
+    ],
+    "kernel": 3,
+    "fc": [
+      64,
+      32
+    ],
+    "dropout": 0.2,
+    "lr": 0.0012498277351555235,
+    "weight_decay": 1e-05,
+    "batch_size": 1024
+  },
+  {
+    "name": "cnn_3",
+    "window": 41,
+    "filters": [
+      64,
+      128
+    ],
+    "kernel": 5,
+    "fc": [
+      64,
+      32
+    ],
+    "dropout": 0.3,
+    "lr": 0.0012621617414674319,
+    "weight_decay": 0.0001,
+    "batch_size": 1024
+  },
+  {
+    "name": "cnn_4",
+    "window": 25,
+    "filters": [
+      32,
+      64
+    ],
+    "kernel": 5,
+    "fc": [
+      64,
+      32
+    ],
+    "dropout": 0.3,
+    "lr": 0.000515631108286464,
+    "weight_decay": 0.0,
+    "batch_size": 1024
+  },
+  {
+    "name": "cnn_5",
+    "window": 17,
+    "filters": [
+      32,
+      64
+    ],
+    "kernel": 3,
+    "fc": [
+      64,
+      32
+    ],
+    "dropout": 0.4,
+    "lr": 0.0003214151216610757,
+    "weight_decay": 0.0,
+    "batch_size": 1024
+  }
+]

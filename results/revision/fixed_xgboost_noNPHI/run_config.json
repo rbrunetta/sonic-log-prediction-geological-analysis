@@ -1,0 +1,20 @@
+{
+  "model": "xgboost",
+  "mode": "fixed",
+  "params": null,
+  "features": "GR,RT90,RHOB",
+  "n_iter": 50,
+  "inner_splits": 10,
+  "device": "cuda",
+  "n_jobs": -1,
+  "wells": null,
+  "out": null,
+  "tag": "noNPHI",
+  "smoke": false,
+  "features_used": [
+    "GR",
+    "RT90",
+    "RHOB"
+  ],
+  "n_wells": 27
+}

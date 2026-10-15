@@ -3,35 +3,42 @@ message: "If you use this software, please cite it as below."
 authors:
   - family-names: "Brunetta"
     given-names: "Rodrigo"
-    email: "rbrunetta.colab@gmail.com"
+    email: "rodrigobrunetta@ufpr.br"
   - family-names: "Aquino"
     given-names: "Carolina Danielski"
     email: "carolina.aquino@ufpr.br"
-title: "Multi-Algorithm Benchmark for Compressional Sonic Log Prediction in the Sergipe-Alagoas Basin: A Geological Hypothesis Testing Framework for Model Failure Diagnosis"
-version: 1.0.0
-date-released: 2026-07-11
+title: "Sonic Log Prediction and Geological Diagnosis of Model Failure in the Sergipe-Alagoas Basin: code and data of a doctoral research"
+version: 1.1.0
+date-released: 2026-10-14
 url: "https://github.com/rbrunetta/sonic-log-prediction-geological-analysis"
 abstract: >
-  A benchmark study comparing 6 methods (XGBoost, LightGBM, HistGradientBoosting,
-  Random Forest, MLP, CNN-1D) for DT sonic log prediction
-  using Leave-One-Well-Out (LOWO) validation across 27 wells in the
-  Sergipe-Alagoas Basin, Brazil. Developed as part of a PhD thesis in Geology
-  at Universidade Federal do Parana (UFPR).
+  Code, data and results of a doctoral research on the prediction of the
+  compressional sonic log (DT) from conventional well logs in the
+  Sergipe-Alagoas Basin, Brazil. Six machine-learning and deep-learning methods
+  (XGBoost, LightGBM, HistGradientBoosting, Random Forest, MLP, 1D-CNN) and a
+  Ridge baseline are evaluated with Leave-One-Well-Out (LOWO) validation across
+  27 offshore wells, with hyperparameters selected inside each held-out well
+  (nested validation). The repository also contains an exploratory framework of
+  eight geological hypotheses to diagnose the wells where the models fail.
+  Developed as part of a PhD thesis in Geology at Universidade Federal do
+  Parana (UFPR).
 keywords:
   - sonic log prediction
   - machine learning
   - well log analysis
+  - leave-one-well-out validation
+  - nested validation
   - XGBoost
   - Sergipe-Alagoas Basin
-  - LOWO validation
+  - model failure diagnosis
 license: MIT
-preferred-citation:
-  type: software
-  authors:
-    - family-names: "Brunetta"
-      given-names: "Rodrigo"
-    - family-names: "Aquino"
-      given-names: "Carolina Danielski"
-  title: "Multi-Algorithm Benchmark for Compressional Sonic Log Prediction in the Sergipe-Alagoas Basin: A Geological Hypothesis Testing Framework for Model Failure Diagnosis"
-  year: 2026
-  url: "https://github.com/rbrunetta/sonic-log-prediction-geological-analysis"
+repository-code: "https://github.com/rbrunetta/sonic-log-prediction-geological-analysis"
+references:
+  - type: software
+    title: "Sonic Log Prediction using XGBoost (first article of the thesis)"
+    authors:
+      - family-names: "Brunetta"
+        given-names: "Rodrigo"
+      - family-names: "Aquino"
+        given-names: "Carolina Danielski"
+    url: "https://github.com/rbrunetta/sonic-log-prediction"

@@ -1,0 +1,21 @@
+{
+  "model": "histgb",
+  "mode": "fixed",
+  "params": null,
+  "features": "GR,RT90,RHOB,NPHI",
+  "n_iter": 50,
+  "inner_splits": 10,
+  "device": "cpu",
+  "n_jobs": -1,
+  "wells": null,
+  "out": null,
+  "tag": "envcheck",
+  "smoke": false,
+  "features_used": [
+    "GR",
+    "RT90",
+    "RHOB",
+    "NPHI"
+  ],
+  "n_wells": 27
+}

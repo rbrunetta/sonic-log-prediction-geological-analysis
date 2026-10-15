@@ -1,0 +1,21 @@
+{
+  "model": "randomforest",
+  "mode": "nested",
+  "params": null,
+  "features": "GR,RT90,RHOB,NPHI",
+  "n_iter": 20,
+  "inner_splits": 5,
+  "device": "cpu",
+  "n_jobs": 10,
+  "wells": null,
+  "out": null,
+  "tag": "",
+  "smoke": false,
+  "features_used": [
+    "GR",
+    "RT90",
+    "RHOB",
+    "NPHI"
+  ],
+  "n_wells": 27
+}

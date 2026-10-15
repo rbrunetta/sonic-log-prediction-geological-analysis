@@ -1,0 +1,27 @@
+Formation,Lithology,N,wells,DT_real_mean,DT_pred_mean,Bias(pred-real),MAE,Single_well_cell
+FM. CALUMBI,breccia,17,1,71.01,70.58,-0.43,2.37,True
+FM. CALUMBI,calcilutite,620,5,90.24,93.43,3.2,4.39,False
+FM. CALUMBI,conglomerate,878,8,78.47,76.78,-1.69,4.84,False
+FM. CALUMBI,conglomeratic_sandstone,67,3,75.18,73.56,-1.62,3.87,False
+FM. CALUMBI,diamictite,1379,4,103.9,101.36,-2.54,4.71,False
+FM. CALUMBI,limestone,347,1,103.68,102.16,-1.52,3.2,True
+FM. CALUMBI,marl,773,6,104.4,103.28,-1.12,4.13,False
+FM. CALUMBI,mudstone,1034,4,108.22,106.02,-2.2,3.9,False
+FM. CALUMBI,sandstone,25399,24,85.74,86.06,0.32,4.05,False
+FM. CALUMBI,shale,174830,25,101.04,100.66,-0.38,3.11,False
+FM. CALUMBI,siltstone,2903,11,91.99,91.69,-0.31,3.51,False
+FM. COQUEIRO SECO,calcilutite,38,1,74.59,77.93,3.34,6.5,True
+FM. COQUEIRO SECO,sandstone,676,1,80.39,86.11,5.72,8.14,True
+FM. COQUEIRO SECO,shale,1429,1,83.89,85.98,2.09,5.66,True
+FM. COTINGUIBA,calcilutite,246,3,66.17,66.67,0.5,3.22,False
+FM. COTINGUIBA,marl,308,1,71.99,69.14,-2.85,3.9,True
+FM. COTINGUIBA,sandstone,39,1,86.6,93.85,7.25,7.5,True
+FM. COTINGUIBA,shale,955,3,95.5,88.88,-6.62,7.71,False
+FM. MURIBECA,calcilutite,192,2,76.9,82.14,5.23,5.79,False
+FM. MURIBECA,sandstone,121,2,76.4,79.0,2.6,5.15,False
+FM. MURIBECA,shale,2180,2,84.56,85.69,1.12,3.76,False
+FM. RIACHUELO,calcilutite,502,3,76.78,76.35,-0.43,3.78,False
+FM. RIACHUELO,igneous,701,1,65.38,70.9,5.52,6.21,True
+FM. RIACHUELO,marl,2736,2,78.18,77.25,-0.93,2.48,False
+FM. RIACHUELO,sandstone,3726,3,71.96,73.85,1.89,4.02,False
+FM. RIACHUELO,shale,9719,5,81.9,81.3,-0.6,3.07,False
