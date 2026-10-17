@@ -113,6 +113,8 @@ data/annotations/litologia.zip
 
 # Keep the frozen environment of the revision scripts (otherwise caught by *.txt)
 !scripts/revision/requirements_geo_freeze.txt
+# Root requirements file referenced by the README
+!requirements.txt
 
 # Local archive (nothing here is deleted; kept out of the repository)
 archive/

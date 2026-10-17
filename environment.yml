@@ -19,7 +19,10 @@ dependencies:
   - ipykernel>=6.0.0
   - tqdm>=4.62.0
   - joblib>=1.1.0
+  - statsmodels>=0.13
   - pip
   - pip:
     - adjustText>=0.8
+    - lasio>=0.30
+    - lazypredict>=0.2.12
     - -e .
