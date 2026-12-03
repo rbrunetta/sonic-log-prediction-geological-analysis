@@ -1,0 +1,925 @@
+RELATORIO DA AUDITORIA DLIS
+arquivos abertos: 37 | arquivos logicos: 358 | frames: 422 | canais: 6728
+ARQUIVOS COM FALHA (1): Z:\SERGIPE\POCOS\3-BRSA-1244-SES\Perfil Durante a Perfuracao\3-brsa-1244-ses_12_lwd3.dlis
+
+== ARQUIVOS LOGICOS E FRAMES (use para identificar os auxiliares/calibracao) ==
+- 1-brsa-1013-ses_pcor.dlis | LF0 | file_id=BAKERH_00001 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:13
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=3 linhas=555 prof=[4208.8, 4251.0] m
+    frame 0_076201B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=4 linhas=564 prof=[4209.9, 4252.8] m
+- 1-brsa-1013-ses_pcor.dlis | LF1 | file_id=BAKERH_00002 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:14
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=1289 prof=[4088.7, 4186.8] m
+- 1-brsa-1013-ses_pcor.dlis | LF2 | file_id=BAKERH_00003 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:15
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=1406 prof=[3994.6, 4101.6] m
+- 1-brsa-1013-ses_pcor.dlis | LF3 | file_id=BAKERH_00004 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:16
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=1431 prof=[3894.5, 4003.5] m
+- 1-brsa-1013-ses_pcor.dlis | LF4 | file_id=BAKERH_00005 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:16
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=1583 prof=[3793.8, 3914.3] m
+- 1-brsa-1013-ses_pcor.dlis | LF5 | file_id=BAKERH_00006 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:17
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=11 linhas=1114 prof=[3716.2, 3801.0] m  ERRO: curves() strict falhou (field 'CHT.1.0' occurs more than once); lido com strict=False
+- 1-brsa-1013-ses_pcor.dlis | LF6 | file_id=BAKERH_00007 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:18
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=821 prof=[3648.8, 3711.2] m
+- 1-brsa-1013-ses_pcor.dlis | LF7 | file_id=BAKERH_00008 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:19
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=1132 prof=[3585.4, 3671.5] m
+- 1-brsa-1013-ses_pcor.dlis | LF8 | file_id=BAKERH_00009 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:20
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=975 prof=[3598.2, 3672.5] m
+- 1-brsa-1013-ses_pcor.dlis | LF9 | file_id=BAKERH_00010 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:21
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=959 prof=[4182.1, 4255.1] m
+- 1-brsa-1013-ses_pcor.dlis | LF10 | file_id=BAKERH_00011 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:22
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=1340 prof=[4081.9, 4183.9] m
+- 1-brsa-1013-ses_pcor.dlis | LF11 | file_id=BAKERH_00012 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:24
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=991 prof=[4014.5, 4090.0] m
+- 1-brsa-1013-ses_pcor.dlis | LF12 | file_id=BAKERH_00013 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:25
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=830 prof=[3964.5, 4027.7] m
+- 1-brsa-1013-ses_pcor.dlis | LF13 | file_id=BAKERH_00014 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:26
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=2072 prof=[3821.0, 3978.8] m
+- 1-brsa-1013-ses_pcor.dlis | LF14 | file_id=BAKERH_00015 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:27
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=919 prof=[3769.7, 3839.6] m
+- 1-brsa-1013-ses_pcor.dlis | LF15 | file_id=BAKERH_00016 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:28
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=777 prof=[3715.2, 3774.3] m
+- 1-brsa-1013-ses_pcor.dlis | LF16 | file_id=BAKERH_00017 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:29
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=864 prof=[3673.0, 3738.8] m
+- 1-brsa-1013-ses_mrex.dlis | LF0 | file_id=BAKERH_00001 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:03
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=29 linhas=4623 prof=[3555.6, 3907.8] m
+- 1-brsa-1013-ses_mrex.dlis | LF1 | file_id=BAKERH_00002 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:04
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=29 linhas=4739 prof=[3915.0, 4276.0] m
+- 1-brsa-1013-ses_mrex.dlis | LF2 | file_id=BAKERH_00003 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:05
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=29 linhas=1086 prof=[4214.9, 4297.5] m
+- 1-brsa-1013-ses_raw.dlis | LF0 | file_id=BAKERH_00001 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-05-08 21:14:35
+    frame 0_038100B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=5 linhas=23356 prof=[3377.5, 4267.3] m
+    frame 0_076200B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=45 linhas=12136 prof=[3351.8, 4276.5] m
+    frame 0_152400B2: indice=BOREHOLE-DEPTH (m) tipo=depth canais=26 linhas=5969 prof=[3367.9, 4277.4] m
+- 1-brsa-1013-ses_raw.dlis | LF1 | file_id=BAKERH_00002 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-05-08 21:17:29
+    frame 0_038100B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=2742 prof=[4172.1, 4276.5] m
+    frame 0_076200B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=45 linhas=1708 prof=[4146.4, 4276.5] m
+    frame 0_152400B2: indice=BOREHOLE-DEPTH (m) tipo=depth canais=25 linhas=648 prof=[4162.5, 4261.1] m
+- 1-brsa-1013-ses_lwd1.dlis | LF0 | file_id=GEOLOAD.1 | poco=1-BRSA-1013-SES | produto=GEOLOAD | produtor=Halliburton | 2012-04-25 16:00:09
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=8 linhas=7933 prof=[2250.0, 3458.9] m
+- 1-brsa-1013-ses_lwd2.dlis | LF0 | file_id=GEOLOAD.1 | poco=1-BRSA-1013-SES | produto=GEOLOAD | produtor=Halliburton | 2012-04-25 22:00:17
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=5516 prof=[3430.1, 4270.6] m
+- 1-brsa-1013-ses_lwd2.dlis | LF1 | file_id=GEOLOAD.2 | poco=1-BRSA-1013-SES | produto=GEOLOAD | produtor=Halliburton | 2012-04-25 22:00:19
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=5398 prof=[3449.6, 4272.1] m
+- 1-brsa-1013-ses_rci.dlis | LF0 | file_id=BAKERH_00001 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:35
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=18 linhas=1837 prof=[3572.0, 3711.9] m
+- 1-brsa-1013-ses_rci.dlis | LF1 | file_id=BAKERH_00002 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:36
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=18 linhas=639 prof=[3736.5, 3785.2] m
+- 1-brsa-1013-ses_rci.dlis | LF2 | file_id=BAKERH_00003 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:37
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=18 linhas=1067 prof=[3899.0, 3980.2] m
+- 1-brsa-1013-ses_rci.dlis | LF3 | file_id=BAKERH_00004 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:38
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=16 linhas=840 prof=[3964.0, 4027.9] m
+- 1-brsa-1013-ses_rci.dlis | LF4 | file_id=BAKERH_00005 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:39
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=18 linhas=818 prof=[3970.8, 4033.0] m
+- 1-brsa-1013-ses_rci.dlis | LF5 | file_id=BAKERH_00006 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:40
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=18 linhas=1288 prof=[3992.1, 4090.2] m
+- 1-brsa-1013-ses_rci.dlis | LF6 | file_id=BAKERH_00007 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:41
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=18 linhas=744 prof=[4021.5, 4078.1] m
+- 1-brsa-1013-ses_rci.dlis | LF7 | file_id=BAKERH_00008 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:42
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=18 linhas=1981 prof=[nan, nan] m
+- 1-brsa-1013-ses_rci.dlis | LF8 | file_id=BAKERH_00009 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:44
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=18 linhas=3357 prof=[nan, nan] m
+- 1-brsa-1013-ses_rci.dlis | LF9 | file_id=BAKERH_00010 | poco=1-BRSA-1013-SES | produto=WFM/eclips | produtor=ATLAS | 2012-06-12 10:00:45
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=23 linhas=41057 prof=[nan, nan] m
+    frame 3_000000B1: indice=TIME (s) tipo=time canais=13 linhas=1711 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_hrsct.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 10:00:28
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=7 linhas=12289 prof=[4304.6, 5533.4] m
+- 3-brsa-1244-ses_12_cast1.dlis | LF0 | file_id=R:Cast.001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 12:02:58
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=31 linhas=198294 prof=[4436.0, 5427.5] m
+- 3-brsa-1244-ses_12_cast1.dlis | LF1 | file_id=CAST_S.002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 12:03:24
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=31 linhas=20000 prof=[5015.0, 5115.0] m
+- 3-brsa-1244-ses_12_cast2.dlis | LF0 | file_id=R:Cast.001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:06:33
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=31 linhas=216858 prof=[4436.0, 5520.3] m
+- 3-brsa-1244-ses_12_cast2.dlis | LF1 | file_id=R:Cast.002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:07:02
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=31 linhas=20000 prof=[5015.0, 5115.0] m
+- 3-brsa-1244-ses_12_csng.dlis | LF0 | file_id=CSNG-4.001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:24
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=11949 prof=[4304.6, 5499.4] m
+- 3-brsa-1244-ses_12_csng.dlis | LF1 | file_id=CSNG-4.002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:24
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=1539 prof=[5345.3, 5499.1] m
+- 3-brsa-1244-ses_12_ict.dlis | LF0 | file_id=Depth_.001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:25
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=32 linhas=12284 prof=[4305.1, 5533.4] m
+- 3-brsa-1244-ses_12_ict.dlis | LF1 | file_id=Depth_.002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:25
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=32 linhas=1879 prof=[5345.5, 5533.3] m
+- 3-brsa-1244-ses_12_mril.dlis | LF0 | file_id=Depth_.001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:27
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=23 linhas=10906 prof=[4440.6, 5531.1] m
+- 3-brsa-1244-ses_12_mril.dlis | LF1 | file_id=Depth_.002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:28
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=23 linhas=1230 prof=[5006.0, 5128.9] m
+- 3-brsa-1244-ses_12_omri.dlis | LF0 | file_id=D4TG  .001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:28
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=40 linhas=394321 prof=[4458.2, 5444.0] m
+- 3-brsa-1244-ses_12_omri.dlis | LF1 | file_id=D4TG  .002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:09:42
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=40 linhas=17201 prof=[5072.0, 5115.0] m
+- 3-brsa-1244-ses_12_quadstac.dlis | LF0 | file_id=SDLT  .001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:29
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=50 linhas=12284 prof=[4305.1, 5533.4] m
+- 3-brsa-1244-ses_12_quadstac.dlis | LF1 | file_id=SDLT  .002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:29
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=50 linhas=1879 prof=[5345.5, 5533.3] m
+- 3-brsa-1244-ses_12_quadstac.dlis | LF2 | file_id=Depth_.003 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:29
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=35 linhas=7511 prof=[5345.5, 5533.2] m
+- 3-brsa-1244-ses_17_acrt_sdl.dlis | LF0 | file_id=SDLT  .001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:30
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=39 linhas=8345 prof=[3615.0, 4449.4] m
+- 3-brsa-1244-ses_17_acrt_sdl.dlis | LF1 | file_id=RWCH  .002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:30
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=39 linhas=1331 prof=[4315.0, 4448.0] m
+- 3-brsa-1244-ses_17_acrt_sdl.dlis | LF2 | file_id=Depth_.003 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:31
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=28 linhas=5321 prof=[4315.0, 4448.0] m
+- 3-brsa-1244-ses_17_ict.dlis | LF0 | file_id=Depth_.001 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:31
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=32 linhas=8345 prof=[3615.0, 4449.4] m
+- 3-brsa-1244-ses_17_ict.dlis | LF1 | file_id=Depth_.002 | poco=3-BRSA-1244-SES | produto=DLIS/U | produtor=Schlumberger | 2014-11-17 11:12:31
+    frame 1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=32 linhas=1331 prof=[4315.0, 4448.0] m
+- 3-brsa-1244-ses_17_lwd2.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-10-29 08:00:16
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=5294 prof=[3640.1, 4446.7] m
+- 3-brsa-1244-ses_17_lwd2.dlis | LF1 | file_id=GEOLOAD.2 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-10-29 08:00:17
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=5174 prof=[3630.0, 4418.4] m
+- 3-brsa-1244-ses_26_lwd1.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-06-09 15:00:33
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=12 linhas=5461 prof=[2830.1, 3662.2] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:20
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=601 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF1 | file_id=GEOLOAD.2 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:21
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1201 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF2 | file_id=GEOLOAD.3 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:22
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=451 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF3 | file_id=GEOLOAD.4 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:23
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=475 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF4 | file_id=GEOLOAD.5 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:24
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=837 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF5 | file_id=GEOLOAD.6 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:25
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=499 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF6 | file_id=GEOLOAD.7 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:26
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=441 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF7 | file_id=GEOLOAD.8 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:27
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=496 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF8 | file_id=GEOLOAD.9 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:28
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=551 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF9 | file_id=GEOLOAD.10 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:29
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=419 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF10 | file_id=GEOLOAD.11 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:29
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=343 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF11 | file_id=GEOLOAD.12 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:30
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=586 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF12 | file_id=GEOLOAD.13 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:31
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=461 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF13 | file_id=GEOLOAD.14 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:32
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=457 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF14 | file_id=GEOLOAD.15 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:33
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=331 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF15 | file_id=GEOLOAD.16 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:34
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=347 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF16 | file_id=GEOLOAD.17 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:35
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=455 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF17 | file_id=GEOLOAD.18 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:36
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=441 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF18 | file_id=GEOLOAD.19 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:37
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=415 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF19 | file_id=GEOLOAD.20 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:38
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=452 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF20 | file_id=GEOLOAD.21 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:39
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=548 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF21 | file_id=GEOLOAD.22 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:40
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=603 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF22 | file_id=GEOLOAD.23 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:40
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=309 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF23 | file_id=GEOLOAD.24 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:41
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1425 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF24 | file_id=GEOLOAD.25 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:42
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=509 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF25 | file_id=GEOLOAD.26 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:43
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=870 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF26 | file_id=GEOLOAD.27 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:44
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=655 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF27 | file_id=GEOLOAD.28 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:45
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=772 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF28 | file_id=GEOLOAD.29 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:46
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=980 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF29 | file_id=GEOLOAD.30 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:47
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=352 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF30 | file_id=GEOLOAD.31 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:48
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=537 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF31 | file_id=GEOLOAD.32 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:49
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=448 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF32 | file_id=GEOLOAD.33 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:50
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=538 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF33 | file_id=GEOLOAD.34 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:51
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=618 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF34 | file_id=GEOLOAD.35 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:52
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=606 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF35 | file_id=GEOLOAD.36 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:53
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=232 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF36 | file_id=GEOLOAD.37 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:54
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=199 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF37 | file_id=GEOLOAD.38 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:54
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=896 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF38 | file_id=GEOLOAD.39 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:55
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=989 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF39 | file_id=GEOLOAD.40 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:56
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1016 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF40 | file_id=GEOLOAD.41 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:57
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=812 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF41 | file_id=GEOLOAD.42 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:58
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=585 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF42 | file_id=GEOLOAD.43 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:59
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1192 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF43 | file_id=GEOLOAD.44 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:00
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=186 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF44 | file_id=GEOLOAD.45 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:01
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1283 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF45 | file_id=GEOLOAD.46 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:02
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=289 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF46 | file_id=GEOLOAD.47 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:03
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=493 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF47 | file_id=GEOLOAD.48 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:04
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=512 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF48 | file_id=GEOLOAD.49 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:05
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=372 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF49 | file_id=GEOLOAD.50 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:06
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1141 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF50 | file_id=GEOLOAD.51 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:07
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=785 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF51 | file_id=GEOLOAD.52 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:08
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=609 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF52 | file_id=GEOLOAD.53 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:09
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=524 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF53 | file_id=GEOLOAD.54 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:10
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=482 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF54 | file_id=GEOLOAD.55 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:10
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=438 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF55 | file_id=GEOLOAD.56 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:11
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=231 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF56 | file_id=GEOLOAD.57 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:12
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=497 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF57 | file_id=GEOLOAD.58 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:13
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1029 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF58 | file_id=GEOLOAD.59 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:14
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1221 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF59 | file_id=GEOLOAD.60 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:15
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=612 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF60 | file_id=GEOLOAD.61 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:16
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=470 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF61 | file_id=GEOLOAD.62 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:17
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=329 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF62 | file_id=GEOLOAD.63 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:18
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=442 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF63 | file_id=GEOLOAD.64 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:19
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=296 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF64 | file_id=GEOLOAD.65 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:20
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=332 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF65 | file_id=GEOLOAD.66 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:21
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1706 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF66 | file_id=GEOLOAD.67 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:22
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1108 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF67 | file_id=GEOLOAD.68 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:23
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=592 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF68 | file_id=GEOLOAD.69 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:23
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=652 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF69 | file_id=GEOLOAD.70 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:24
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=924 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF70 | file_id=GEOLOAD.71 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:25
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=745 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF71 | file_id=GEOLOAD.72 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:26
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=791 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF72 | file_id=GEOLOAD.73 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:27
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=438 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF73 | file_id=GEOLOAD.74 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:28
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=667 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF74 | file_id=GEOLOAD.75 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:29
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=634 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF75 | file_id=GEOLOAD.76 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:30
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=2561 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF76 | file_id=GEOLOAD.77 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:31
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=330 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF77 | file_id=GEOLOAD.78 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:32
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=214 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF78 | file_id=GEOLOAD.79 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:33
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=237 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF79 | file_id=GEOLOAD.80 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:34
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=201 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF80 | file_id=GEOLOAD.81 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:35
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=245 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF81 | file_id=GEOLOAD.82 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:36
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=315 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF82 | file_id=GEOLOAD.83 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:37
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=257 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF83 | file_id=GEOLOAD.84 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:38
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=1447 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF84 | file_id=GEOLOAD.85 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:39
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=831 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF85 | file_id=GEOLOAD.86 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:40
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=912 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF86 | file_id=GEOLOAD.87 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:41
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=359 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_pre.dlis | LF87 | file_id=GEOLOAD.88 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 13:00:42
+    frame 50: indice=TIME (ms) tipo=time canais=17 linhas=957 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 11:00:09
+    frame 50: indice=TIME (ms) tipo=time canais=59 linhas=24081 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF1 | file_id=GEOLOAD.2 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 11:00:13
+    frame 50: indice=TIME (ms) tipo=time canais=59 linhas=21164 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF2 | file_id=GEOLOAD.3 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 11:00:15
+    frame 50: indice=TIME (ms) tipo=time canais=59 linhas=16023 prof=[nan, nan] m
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF3 | file_id=GEOLOAD.4 | poco=3-BRSA-1244-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-12 11:00:17
+    frame 50: indice=TIME (ms) tipo=time canais=59 linhas=10755 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF0 | file_id=00001_N813A03_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:07
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=561 prof=[4368.0, 4410.7] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF1 | file_id=00002_N813A07_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:07
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=419 prof=[4510.2, 4542.1] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF2 | file_id=00003_N813A13_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:07
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=431 prof=[4575.9, 4608.7] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF3 | file_id=00004_N813A14_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:07
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=510 prof=[4563.6, 4602.4] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF4 | file_id=00005_N813A17_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:07
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=380 prof=[4569.6, 4598.5] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF5 | file_id=00006_N813A21_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=463 prof=[4650.5, 4685.7] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF6 | file_id=00007_N813A26_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=494 prof=[4667.8, 4705.4] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF7 | file_id=00008_N813A30_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=637 prof=[4676.9, 4725.4] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF8 | file_id=00009_N813A34_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=441 prof=[4688.8, 4722.3] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF9 | file_id=00010_N813A48_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=558 prof=[4704.4, 4746.8] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF10 | file_id=00011_N813A64_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=432 prof=[4961.5, 4994.4] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF11 | file_id=00012_N813A69_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=480 prof=[5060.3, 5096.8] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF12 | file_id=00013_N813A84_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:08
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=532 prof=[5198.6, 5239.1] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF13 | file_id=00014_N813A91_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=482 prof=[5232.4, 5269.1] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF14 | file_id=00015_N813A97_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=461 prof=[5293.5, 5328.5] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF15 | file_id=00016_N813A103_PCOR_CORRELATION | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=481 prof=[5301.1, 5337.7] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF16 | file_id=00017_N813A04_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=999 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF17 | file_id=00018_N813A05_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1471 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF18 | file_id=00019_N813A06_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1165 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF19 | file_id=00020_N813A08_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:09
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=863 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF20 | file_id=00021_N813A09_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1677 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF21 | file_id=00022_N813A10_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1051 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF22 | file_id=00023_N813A11_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=751 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF23 | file_id=00024_N813A12_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1235 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF24 | file_id=00025_N813A15_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=843 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF25 | file_id=00026_N813A16_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=923 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF26 | file_id=00027_N813A18_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:10
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=669 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF27 | file_id=00028_N813A19_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:11
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=931 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF28 | file_id=00029_N813A20_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:11
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1005 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF29 | file_id=00030_N813A22_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:11
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=861 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF30 | file_id=00031_N813A23_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:11
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=669 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF31 | file_id=00032_N813A24_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:11
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=773 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF32 | file_id=00033_N813A25_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:33:11
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=697 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF33 | file_id=00034_N813A27_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:25
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=667 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF34 | file_id=00035_N813A28_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:25
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=665 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF35 | file_id=00036_N813A29_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:25
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=911 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF36 | file_id=00037_N813A31_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:25
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=705 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF37 | file_id=00038_N813A32_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=531 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF38 | file_id=00039_N813A33_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=583 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF39 | file_id=00040_N813A35_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1211 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF40 | file_id=00041_N813A37_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1395 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF41 | file_id=00042_N813A40_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2113 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF42 | file_id=00043_N813A41_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2441 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF43 | file_id=00044_N813A43_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=743 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF44 | file_id=00045_N813A44_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1215 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF45 | file_id=00046_N813A45_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2715 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF46 | file_id=00047_N813A49_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=835 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF47 | file_id=00048_N813A50_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=457 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF48 | file_id=00049_N813A52_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1323 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF49 | file_id=00050_N813A53_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1201 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF50 | file_id=00051_N813A55_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:28
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=963 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF51 | file_id=00052_N813A56_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:28
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=59 linhas=977 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF52 | file_id=00053_N813A57_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:28
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1187 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF53 | file_id=00054_N813A59_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:28
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=845 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF54 | file_id=00055_N813A60_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:28
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=937 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF55 | file_id=00056_N813A61_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1105 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF56 | file_id=00057_N813A62_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1799 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF57 | file_id=00058_N813A63_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1337 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF58 | file_id=00059_N813A65_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1683 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF59 | file_id=00060_N813A66_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1155 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF60 | file_id=00061_N813A67_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1211 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF61 | file_id=00062_N813A68_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1649 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF62 | file_id=00063_N813A70_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=901 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF63 | file_id=00064_N813A71_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=989 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF64 | file_id=00065_N813A72_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=939 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF65 | file_id=00066_N813A74_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1425 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF66 | file_id=00067_N813A75_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=9 linhas=1045 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF67 | file_id=00068_N813A79_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=655 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF68 | file_id=00069_N813A80_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1527 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF69 | file_id=00070_N813A81_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=919 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF70 | file_id=00071_N813A82_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=915 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF71 | file_id=00072_N813A83_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=867 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF72 | file_id=00073_N813A85_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=629 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF73 | file_id=00074_N813A86_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=633 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF74 | file_id=00075_N813A87_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1251 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF75 | file_id=00076_N813A89_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=751 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF76 | file_id=00077_N813A90_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=907 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF77 | file_id=00078_N813A92_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1217 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF78 | file_id=00079_N813A93_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1055 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF79 | file_id=00080_N813A95_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=773 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF80 | file_id=00081_N813A96_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=757 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF81 | file_id=00082_N813A100_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=915 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF82 | file_id=00083_N813A102_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1945 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF83 | file_id=00084_N813A104_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2155 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF84 | file_id=00085_N813A105_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:34
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1051 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF85 | file_id=00086_N813A98_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:34
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=691 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF86 | file_id=00087_N813A99_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:34
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1381 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF87 | file_id=00088_N813A106_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:34
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=947 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_pcor-7155.dlis | LF88 | file_id=00089_N813A107_PCOR_SAMPLES | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:51:34
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=693 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF0 | file_id=00001_N813A01 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:38:46
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=384 prof=[5571.2, 5600.4] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF1 | file_id=00002_N813A02 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:21
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=3953 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF2 | file_id=00003_N813A03 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:22
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=875 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF3 | file_id=00004_N813A04 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:22
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1309 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF4 | file_id=00005_N813A05 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:23
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=855 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF5 | file_id=00006_N813A06 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:24
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1487 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF6 | file_id=00007_N813A07 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:24
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1231 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF7 | file_id=00008_N813A08 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:25
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1325 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF8 | file_id=00009_N813A09 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:25
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=702 prof=[5467.7, 5521.1] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF9 | file_id=00010_N813A10 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1005 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF10 | file_id=00011_N813A11 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:26
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=925 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF11 | file_id=00012_N813A12 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:27
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=943 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF12 | file_id=00013_N813A13 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:28
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1907 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF13 | file_id=00014_N813A14 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:28
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=889 prof=[5398.5, 5466.1] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF14 | file_id=00015_N813A15 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1331 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF15 | file_id=00016_N813A16 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:29
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2681 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF16 | file_id=00017_N813A17 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=981 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF17 | file_id=00018_N813A18 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:30
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1353 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF18 | file_id=00019_N813A20 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:30
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=1124 prof=[5396.6, 5482.1] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF19 | file_id=00020_N813A21 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=797 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF20 | file_id=00021_N813A22 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:31
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=707 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF21 | file_id=00022_N813A23 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=735 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF22 | file_id=00023_N813A24 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:32
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1389 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF23 | file_id=00024_N813A25 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1047 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF24 | file_id=00025_N813A26 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:33
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2051 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF25 | file_id=00026_N813A27 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:34
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=967 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF26 | file_id=00027_N813A28 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:35
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=751 prof=[5373.3, 5430.5] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF27 | file_id=00028_N813A29 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:35
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=693 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF28 | file_id=00029_N813A30 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:36
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=997 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF29 | file_id=00030_N813A31 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:36
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=863 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF30 | file_id=00031_N813A32 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:37
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=2657 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF31 | file_id=00032_N813A33 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:38
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=646 prof=[5335.8, 5385.0] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF32 | file_id=00033_N813A34 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:38
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=867 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF33 | file_id=00034_N813A35 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:39
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=899 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF34 | file_id=00035_N813A36 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:39
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1209 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF35 | file_id=00036_N813A37 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:40
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1191 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF36 | file_id=00037_N813A38 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:41
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1981 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF37 | file_id=00038_N813A39 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:42
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=1150 prof=[5519.1, 5606.6] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF38 | file_id=00039_N813A40 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:42
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1047 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF39 | file_id=00040_N813A41 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:43
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=687 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF40 | file_id=00041_N813A42 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:44
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=801 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF41 | file_id=00042_N813A43 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:44
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1119 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF42 | file_id=00043_N813A44 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:45
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1145 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF43 | file_id=00044_N813A45 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:45
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=9 linhas=1014 prof=[5350.8, 5428.0] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF44 | file_id=00045_N813A46 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:46
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=935 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF45 | file_id=00046_N813A47 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:46
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1087 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF46 | file_id=00047_N813A48 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:47
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1439 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF47 | file_id=00048_N813A49 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:48
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=1163 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_pcor-7151.dlis | LF48 | file_id=00049_N813A50 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:42:48
+    frame 0_500000B0: indice=TIME (s) tipo=time canais=8 linhas=957 prof=[nan, nan] m
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | file_id=00001_N838DCAL04_MAIN1 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:58:51
+    frame 0_005080B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=184 linhas=202183 prof=[4314.0, 5341.1] m
+    frame 0_002540B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=108 linhas=404158 prof=[4314.0, 5340.6] m
+    frame 0_076200B2: indice=BOREHOLE-DEPTH (m) tipo=depth canais=131 linhas=13659 prof=[4308.0, 5348.8] m
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | file_id=00002_N838DCAL02_REVEST | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:06:59
+    frame 0_005080B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=184 linhas=28761 prof=[4630.6, 4776.7] m
+    frame 0_002540B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=108 linhas=57314 prof=[4630.6, 4776.1] m
+    frame 0_076200B2: indice=BOREHOLE-DEPTH (m) tipo=depth canais=131 linhas=2098 prof=[4624.6, 4784.4] m
+- 3-brsa-1251-ses_12_mrex-7141.dlis | LF0 | file_id=00001_MREXPRINCIPAL_MAIN1_RUN2 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-04 09:56:29
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=29 linhas=13814 prof=[4295.6, 5348.2] m
+    frame 0_076191B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=4 linhas=13817 prof=[4295.5, 5348.2] m
+- 3-brsa-1251-ses_12_mrex-7141.dlis | LF1 | file_id=00002_N857D05T1_REP_LOW_RUN2 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-04 09:56:30
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=29 linhas=1664 prof=[5222.4, 5349.1] m
+    frame 0_076147B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=4 linhas=1665 prof=[5222.4, 5349.1] m
+- 3-brsa-1251-ses_12_raw-7135.dlis | LF0 | file_id=00001_SO_DSL_MAIN1_RUN3 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:12:53
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=26 linhas=13783 prof=[4296.8, 5347.0] m
+- 3-brsa-1251-ses_12_raw-7135.dlis | LF1 | file_id=00002_SO_DSL_REVEST_RUN3 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:12:53
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=26 linhas=1839 prof=[5206.4, 5346.4] m
+    frame 0_038100B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=6 linhas=3431 prof=[5215.7, 5346.4] m
+- 3-brsa-1251-ses_12_raw1-7139.dlis | LF0 | file_id=00001_N779Y08_MAIN1_RUN3 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:17:48
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=39 linhas=13783 prof=[4296.8, 5347.0] m
+- 3-brsa-1251-ses_12_raw1-7139.dlis | LF1 | file_id=00002_N779Y07_REVEST_RUN3 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:17:48
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=39 linhas=1839 prof=[5206.4, 5346.4] m
+    frame 0_038100B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=17 linhas=3521 prof=[5212.3, 5346.4] m
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | file_id=00001_N779Y03_MAIN1 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:23:23
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=76 linhas=14097 prof=[4274.6, 5348.7] m
+    frame 0_152400B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=27 linhas=7009 prof=[4283.5, 5351.5] m
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | file_id=00002_N779Y02_REVEST | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:23:38
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=73 linhas=2333 prof=[5171.7, 5349.4] m
+    frame 0_152400B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=27 linhas=1126 prof=[5180.7, 5352.1] m
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF2 | file_id=00003_3DEX_PRINCIPAL_MAIN1 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:23:41
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=31 linhas=14099 prof=[4274.6, 5348.9] m
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF3 | file_id=00004_3DEX_REPETIDA_REVEST | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 17:23:42
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=31 linhas=2333 prof=[5171.7, 5349.4] m
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF0 | file_id=00001_TUBERIA_LIVRE | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-01 14:20:42
+    frame 0_152400B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=873 prof=[2863.6, 2996.5] m
+    frame 0_076200B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=28 linhas=2047 prof=[2854.1, 3010.1] m
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF1 | file_id=00002_PRINCIPAL_COMBO | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-01 14:20:53
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=27 linhas=16888 prof=[3070.4, 4357.2] m
+    frame 0_152400B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=8266 prof=[3084.1, 4343.7] m
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF2 | file_id=00003_REPETIDA_COMBO | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-01 14:21:32
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=2 linhas=1958 prof=[4181.6, 4330.8] m
+    frame 0_152400B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=943 prof=[4191.3, 4334.9] m
+    frame 0_038100B2: indice=BOREHOLE-DEPTH (m) tipo=depth canais=3 linhas=4488 prof=[4177.4, 4348.3] m
+    frame 0_076200B3: indice=BOREHOLE-DEPTH (m) tipo=depth canais=24 linhas=1858 prof=[4207.0, 4348.5] m
+- 3-brsa-1251-ses_8_mrex-7140.dlis | LF0 | file_id=00001_MREX_PRIN | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:36:00
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=22 linhas=4488 prof=[5277.0, 5618.9] m
+- 3-brsa-1251-ses_8_mrex-7140.dlis | LF1 | file_id=00002_MREX_REP | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:36:09
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=22 linhas=2070 prof=[5311.0, 5468.6] m
+- 3-brsa-1251-ses_12_ewr-7147.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-09-16 12:00:36
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=20 linhas=6696 prof=[4320.1, 5340.4] m
+- 3-brsa-1251-ses_17_ewr-7149.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-14 16:00:00
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=8229 prof=[3095.1, 4349.0] m
+- 3-brsa-1251-ses_17_ewr-7149.dlis | LF1 | file_id=GEOLOAD.2 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-14 16:00:01
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=8052 prof=[3095.1, 4322.1] m
+- 3-brsa-1251-ses_26_ewr-7150.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-08-01 11:00:11
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=12 linhas=5480 prof=[2285.1, 3120.1] m
+- 3-brsa-1251-ses_8_ewr-7148.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-10-01 09:00:01
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=20 linhas=2073 prof=[5300.0, 5615.8] m
+- 3-brsa-1251-ses_8_ewr-7148.dlis | LF1 | file_id=GEOLOAD.2 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-10-01 09:00:02
+    frame 50: indice=BOREHOLE-DEPTH (m) tipo=depth canais=15 linhas=1911 prof=[5286.1, 5577.2] m
+- 3-brsa-1251-ses_8_geotap-7152.dlis | LF0 | file_id=GEOLOAD.1 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-10-01 10:00:48
+    frame 50: indice=TIME (ms) tipo=time canais=5 linhas=3830 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_geotap-7152.dlis | LF1 | file_id=GEOLOAD.2 | poco=3-BRSA-1251-SES | produto=GEOLOAD | produtor=Halliburton | 2013-10-01 10:00:49
+    frame 50: indice=TIME (ms) tipo=time canais=5 linhas=3920 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_vls-7153.dlis | LF0 | file_id=00001_NDSSMLR01 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:50:40
+    frame 0_076199B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=8 linhas=234 prof=[5320.2, 5337.9] m
+    frame 0_076199B1: indice=BOREHOLE-DEPTH (m) tipo=depth canais=2 linhas=219 prof=[5320.2, 5336.8] m
+    frame 0_076200B2: indice=BOREHOLE-DEPTH (m) tipo=depth canais=5 linhas=235 prof=[5319.8, 5337.6] m
+- 3-brsa-1251-ses_8_vls-7153.dlis | LF1 | file_id=00002_NDSSMLR04 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:50:55
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=352 prof=[5312.6, 5339.3] m
+- 3-brsa-1251-ses_8_vls-7153.dlis | LF2 | file_id=00003_NDSSMLR06 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-27 10:51:07
+    frame 0_076200B0: indice=BOREHOLE-DEPTH (m) tipo=depth canais=13 linhas=524 prof=[4861.7, 4901.6] m
+- 3-brsa-1251-ses_12_rci-7156.dlis | LF0 | file_id=00001_N801AIC107_RCI_AMOSTRAGEM | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-12-03 16:13:20
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=7 linhas=199121 prof=[nan, nan] m
+    frame 3_000000B1: indice=TIME (s) tipo=time canais=13 linhas=8297 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF0 | file_id=00001_N801AIC03 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:11
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=5175 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=635 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF1 | file_id=00002_N801AIC04 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:13
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3833 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=468 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF2 | file_id=00003_N801AIC05 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:13
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3263 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=396 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF3 | file_id=00004_N801AIC06 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:16
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4164 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=509 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF4 | file_id=00005_N801AIC07 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:17
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=2236 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=268 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF5 | file_id=00006_N801AIC08 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:18
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=8825 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=1092 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF6 | file_id=00007_N801AIC09 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:18
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4319 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=528 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF7 | file_id=00008_N801AIC10 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:19
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4668 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=572 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF8 | file_id=00009_N801AIC11 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:20
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=5316 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=653 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF9 | file_id=00010_N801AIC12 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:21
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=5868 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=722 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF10 | file_id=00011_N801AIC13 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:22
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4220 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=516 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF11 | file_id=00012_N801AIC15 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:23
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4204 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=514 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF12 | file_id=00013_N801AIC16 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:25
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4292 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=525 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF13 | file_id=00014_N801AIC17 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:26
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3476 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=423 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF14 | file_id=00015_N801AIC18 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:27
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4689 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=575 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF15 | file_id=00016_N801AIC19 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:28
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3873 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=473 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF16 | file_id=00017_N801AIC21 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:29
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4332 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=530 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF17 | file_id=00018_N801AIC22 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:30
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3708 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=452 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF18 | file_id=00019_N801AIC23 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:31
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3201 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=389 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF19 | file_id=00020_N801AIC24 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:32
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3863 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=471 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF20 | file_id=00021_N801AIC25 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:32
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4927 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=604 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF21 | file_id=00022_N801AIC26 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:33
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4687 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=574 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF22 | file_id=00023_N801AIC28 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:34
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4500 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=551 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF23 | file_id=00024_N801AIC29 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:35
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4060 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=496 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF24 | file_id=00025_N801AIC30 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:36
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=5409 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=665 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF25 | file_id=00026_N801AIC31 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:37
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=2545 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=307 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF26 | file_id=00027_N801AIC32 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:38
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4639 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=568 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF27 | file_id=00028_N801AIC34 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:38
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4881 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=599 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF28 | file_id=00029_N801AIC35 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:39
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4004 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=489 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF29 | file_id=00030_N801AIC36 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:40
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4724 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=579 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF30 | file_id=00031_N801AIC37 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:41
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3999 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=488 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF31 | file_id=00032_N801AIC38 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:42
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3036 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=368 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF32 | file_id=00033_N801AIC39 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:43
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4028 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=492 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF33 | file_id=00034_N801AIC40 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:44
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3871 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=472 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF34 | file_id=00035_N801AIC41 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:45
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4783 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=586 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF35 | file_id=00036_N801AIC42 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:45
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=7065 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=872 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF36 | file_id=00037_N801AIC44 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:46
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=4596 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=563 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF37 | file_id=00038_N801AIC45 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:47
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=3324 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=404 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF38 | file_id=00039_N801AIC46 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:48
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=5863 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=721 prof=[nan, nan] m
+- 3-brsa-1251-ses_8_rci-7154.dlis | LF39 | file_id=00040_N801AIC47 | poco=3-BRSA-1251-SES | produto=WFM/eclips | produtor=ATLAS | 2014-10-24 15:48:49
+    frame 0_125000B0: indice=TIME (s) tipo=time canais=19 linhas=7420 prof=[nan, nan] m
+    frame 1_000000B1: indice=TIME (s) tipo=time canais=2 linhas=916 prof=[nan, nan] m
+
+== CANDIDATOS A SONICO (todos) ==
+- 1-brsa-1013-ses_raw.dlis | LF0 | 0_152400B2 | DT24.I [us/ft] 'Slowness over 24-inch interval' | mediana=92.1 faixa=[52.7, 119.3] | faixa compressional (<150 us/ft)
+- 1-brsa-1013-ses_raw.dlis | LF0 | 0_152400B2 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 1-brsa-1013-ses_raw.dlis | LF0 | 0_152400B2 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 1-brsa-1013-ses_raw.dlis | LF0 | 0_152400B2 | TT.I [ms] 'Integrated traveltime from acoustic slowness' | mediana=124.2 faixa=[0.0, 261.9] | faixa compressional (<150 us/ft)
+- 1-brsa-1013-ses_raw.dlis | LF1 | 0_152400B2 | DT24.I [us/ft] 'Slowness over 24-inch interval' | mediana=83.2 faixa=[66.4, 110.1] | faixa compressional (<150 us/ft)
+- 1-brsa-1013-ses_raw.dlis | LF1 | 0_152400B2 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 1-brsa-1013-ses_raw.dlis | LF1 | 0_152400B2 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 1-brsa-1013-ses_raw.dlis | LF1 | 0_152400B2 | TT.I [ms] 'Integrated traveltime from acoustic slowness' | mediana=12.1 faixa=[0.0, 24.0] | faixa compressional (<150 us/ft)
+- 1-brsa-1013-ses_lwd2.dlis | LF0 | 50 | DTC [uspf] 'DTC/DTC' | mediana=91.0 faixa=[56.6, 119.2] | faixa compressional (<150 us/ft)
+- 1-brsa-1013-ses_lwd2.dlis | LF0 | 50 | DTCSEMB [NONE] 'DTCSEMB/DTCSemb' | mediana=0.6 faixa=[0.2, 0.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF0 | 1 | ACCX [] 'ACCX/Accelerometer X-Axis' | mediana=0.0 faixa=[-0.3, 0.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF0 | 1 | ACCY [] 'ACCY/Accelerometer Y-Axis' | mediana=0.0 faixa=[-0.3, 0.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF0 | 1 | ACCZ [] 'ACCZ/Accelerometer Z-Axis' | mediana=9.8 faixa=[9.4, 10.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF0 | 1 | ACCQ [] 'ACCQ/Accelerometer Magnitude' | mediana=9.8 faixa=[9.4, 10.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF1 | 1 | ACCX [] 'ACCX/Accelerometer X-Axis' | mediana=-0.0 faixa=[-0.1, 0.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF1 | 1 | ACCY [] 'ACCY/Accelerometer Y-Axis' | mediana=-0.0 faixa=[-0.1, 0.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF1 | 1 | ACCZ [] 'ACCZ/Accelerometer Z-Axis' | mediana=9.8 faixa=[9.5, 10.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast1.dlis | LF1 | 1 | ACCQ [] 'ACCQ/Accelerometer Magnitude' | mediana=9.8 faixa=[9.5, 10.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF0 | 1 | ACCX [] 'ACCX/Accelerometer X-Axis' | mediana=-0.0 faixa=[-0.4, 0.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF0 | 1 | ACCY [] 'ACCY/Accelerometer Y-Axis' | mediana=0.0 faixa=[-0.4, 0.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF0 | 1 | ACCZ [] 'ACCZ/Accelerometer Z-Axis' | mediana=9.7 faixa=[9.4, 11.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF0 | 1 | ACCQ [] 'ACCQ/Accelerometer Magnitude' | mediana=9.7 faixa=[9.4, 11.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF1 | 1 | ACCX [] 'ACCX/Accelerometer X-Axis' | mediana=-0.0 faixa=[-0.1, 0.2] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF1 | 1 | ACCY [] 'ACCY/Accelerometer Y-Axis' | mediana=-0.0 faixa=[-0.1, 0.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF1 | 1 | ACCZ [] 'ACCZ/Accelerometer Z-Axis' | mediana=9.7 faixa=[9.6, 9.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_cast2.dlis | LF1 | 1 | ACCQ [] 'ACCQ/Accelerometer Magnitude' | mediana=9.7 faixa=[9.6, 9.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF0 | 1 | ACCX [] 'ACCX/Accelerometer X-Axis' | mediana=-0.0 faixa=[-0.3, 0.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF0 | 1 | ACCY [] 'ACCY/Accelerometer Y-Axis' | mediana=0.0 faixa=[-0.3, 0.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF0 | 1 | ACCZ [] 'ACCZ/Accelerometer Z-Axis' | mediana=9.7 faixa=[9.2, 10.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF0 | 1 | ACCQ [] 'ACCQ/Accelerometer Magnitude' | mediana=9.7 faixa=[9.2, 10.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF1 | 1 | ACCX [] 'ACCX/Accelerometer X-Axis' | mediana=-0.0 faixa=[-0.1, 0.2] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF1 | 1 | ACCY [] 'ACCY/Accelerometer Y-Axis' | mediana=0.0 faixa=[-0.1, 0.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF1 | 1 | ACCZ [] 'ACCZ/Accelerometer Z-Axis' | mediana=9.8 faixa=[9.6, 9.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_omri.dlis | LF1 | 1 | ACCQ [] 'ACCQ/Accelerometer Magnitude' | mediana=9.8 faixa=[9.6, 9.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_quadstac.dlis | LF0 | 1 | DTC [] 'DTC/DT' | mediana=93.5 faixa=[56.9, 115.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_quadstac.dlis | LF1 | 1 | DTC [] 'DTC/DT' | mediana=80.3 faixa=[59.1, 100.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_17_acrt_sdl.dlis | LF0 | 1 | DT [] 'DT/MonoDeltaT' | mediana=119.3 faixa=[103.8, 141.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_17_acrt_sdl.dlis | LF1 | 1 | DT [] 'DT/MonoDeltaT' | mediana=117.2 faixa=[106.3, 122.6] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_17_lwd2.dlis | LF0 | 50 | DTC [uspf] 'DTC/Compressional Slowness Processed' | mediana=124.4 faixa=[104.0, 143.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_17_lwd2.dlis | LF0 | 50 | DTCSEMB [NONE] 'DTCSEMB/Compressional Coherence' | mediana=0.6 faixa=[0.2, 0.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_17_lwd2.dlis | LF0 | 50 | TTIC [mS] 'TTIC/Compressional Integrated Travel Time' | mediana=0.0 faixa=[0.0, 2.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF0 | 50 | ACCV [cc] 'ACCV/Accumulated Vol' | mediana=95000.6 faixa=[0.0, 279573.0] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF0 | 50 | ACCV1 [cc] 'ACCV1/Accumulated Volume' | mediana=0.0 faixa=[0.0, 0.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF0 | 50 | ACCV2 [cc] 'ACCV2/Accumulated Volume' | mediana=0.0 faixa=[0.0, 87.5] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF1 | 50 | ACCV [cc] 'ACCV/Accumulated Vol' | mediana=104836.6 faixa=[0.0, 296498.2] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF1 | 50 | ACCV1 [cc] 'ACCV1/Accumulated Volume' | mediana=0.0 faixa=[0.0, 0.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF1 | 50 | ACCV2 [cc] 'ACCV2/Accumulated Volume' | mediana=0.0 faixa=[0.0, 0.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF2 | 50 | ACCV [cc] 'ACCV/Accumulated Vol' | mediana=48221.7 faixa=[0.0, 196829.3] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF2 | 50 | ACCV1 [cc] 'ACCV1/Accumulated Volume' | mediana=31.1 faixa=[0.0, 31.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF2 | 50 | ACCV2 [cc] 'ACCV2/Accumulated Volume' | mediana=0.0 faixa=[0.0, 0.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF3 | 50 | ACCV [cc] 'ACCV/Accumulated Vol' | mediana=29866.2 faixa=[0.0, 121433.8] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF3 | 50 | ACCV1 [cc] 'ACCV1/Accumulated Volume' | mediana=0.0 faixa=[0.0, 0.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1244-ses_12_rdt_samp.dlis | LF3 | 50 | ACCV2 [cc] 'ACCV2/Accumulated Volume' | mediana=0.0 faixa=[0.0, 0.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP1A [pF] 'Average imaginary conductivity pad 1 frequency 1' | mediana=11.5 faixa=[0.4, 574.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP1B [pF] 'Average imaginary conductivity pad 1 frequency 2' | mediana=9.1 faixa=[0.4, 50.2] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP2A [pF] 'Average imaginary conductivity pad 2 frequency 1' | mediana=8.1 faixa=[-761.4, 2620.2] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP2B [pF] 'Average imaginary conductivity pad 2 frequency 2' | mediana=6.8 faixa=[0.4, 45.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP3A [pF] 'Average imaginary conductivity pad 3 frequency 1' | mediana=15.2 faixa=[0.5, 793.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP3B [pF] 'Average imaginary conductivity pad 3 frequency 2' | mediana=12.0 faixa=[0.4, 57.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP4A [pF] 'Average imaginary conductivity pad 4 frequency 1' | mediana=10.6 faixa=[-4344.3, 9537.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP4B [pF] 'Average imaginary conductivity pad 4 frequency 2' | mediana=8.7 faixa=[0.4, 52.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP5A [pF] 'Average imaginary conductivity pad 5 frequency 1' | mediana=7.6 faixa=[0.4, 342.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP5B [pF] 'Average imaginary conductivity pad 5 frequency 2' | mediana=6.4 faixa=[0.4, 36.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP6A [pF] 'Average imaginary conductivity pad 6 frequency 1' | mediana=9.5 faixa=[0.4, 457.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | ACP6B [pF] 'Average imaginary conductivity pad 6 frequency 2' | mediana=7.6 faixa=[0.4, 41.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | SFLDQH [us/ft] 'Fluid wave slowness' | mediana=206.0 faixa=[206.0, 206.0] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | SFLDFQH [us/ft] 'Fluid wave slowness (fixed)' | mediana=206.0 faixa=[206.0, 206.0] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF0 | 0_005080B0 | SFLDMQH [us/ft] 'Fluid wave slowness (measured)' | mediana=1464.5 faixa=[240.5, 1464.5] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP1A [pF] 'Average imaginary conductivity pad 1 frequency 1' | mediana=9.5 faixa=[0.5, 603.5] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP1B [pF] 'Average imaginary conductivity pad 1 frequency 2' | mediana=7.8 faixa=[0.4, 52.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP2A [pF] 'Average imaginary conductivity pad 2 frequency 1' | mediana=8.1 faixa=[0.5, 10164.1] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP2B [pF] 'Average imaginary conductivity pad 2 frequency 2' | mediana=6.6 faixa=[0.4, 49.2] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP3A [pF] 'Average imaginary conductivity pad 3 frequency 1' | mediana=11.2 faixa=[0.5, 811.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP3B [pF] 'Average imaginary conductivity pad 3 frequency 2' | mediana=9.0 faixa=[0.4, 48.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP4A [pF] 'Average imaginary conductivity pad 4 frequency 1' | mediana=10.5 faixa=[-44715.5, 85758.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP4B [pF] 'Average imaginary conductivity pad 4 frequency 2' | mediana=8.2 faixa=[0.5, 51.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP5A [pF] 'Average imaginary conductivity pad 5 frequency 1' | mediana=6.8 faixa=[0.5, 634.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP5B [pF] 'Average imaginary conductivity pad 5 frequency 2' | mediana=5.9 faixa=[0.4, 44.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP6A [pF] 'Average imaginary conductivity pad 6 frequency 1' | mediana=10.6 faixa=[0.4, 620.6] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP6B [pF] 'Average imaginary conductivity pad 6 frequency 2' | mediana=8.4 faixa=[0.3, 42.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | SFLDQH [us/ft] 'Fluid wave slowness' | mediana=206.0 faixa=[206.0, 206.0] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | SFLDFQH [us/ft] 'Fluid wave slowness (fixed)' | mediana=206.0 faixa=[206.0, 206.0] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | SFLDMQH [us/ft] 'Fluid wave slowness (measured)' | mediana=1464.5 faixa=[240.5, 1464.5] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | AZXEQI [deg] 'Acoustic tool azimuth, Y-receiver' | mediana=173.9 faixa=[0.2, 360.0] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | DT24QI [us/ft] 'Slowness over 24-inch interval' | mediana=82.2 faixa=[52.3, 101.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | RBXEQI [deg] 'Relative bearing of acoustic Y-receiver to borehole high side' | mediana=191.8 faixa=[0.0, 359.9] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | TTQI [ms] 'Integrated traveltime from acoustic slowness' | mediana=131.8 faixa=[0.0, 273.2] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | AZXEQI [deg] 'Acoustic tool azimuth, Y-receiver' | mediana=204.2 faixa=[0.1, 359.7] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | DT24QI [us/ft] 'Slowness over 24-inch interval' | mediana=70.2 faixa=[52.5, 86.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | RBXEQI [deg] 'Relative bearing of acoustic Y-receiver to borehole high side' | mediana=147.9 faixa=[0.4, 359.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | TTQI [ms] 'Integrated traveltime from acoustic slowness' | mediana=14.3 faixa=[0.0, 29.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF0 | 0_152400B0 | DT24.I [us/ft] 'Slowness over 24-inch interval' | mediana=57.7 faixa=[52.2, 79.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF0 | 0_152400B0 | TT.I [ms] 'Integrated traveltime from acoustic slowness' | mediana=11.6 faixa=[0.0, 23.3] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF0 | 0_152400B0 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF0 | 0_152400B0 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF1 | 0_152400B1 | DT24.I [us/ft] 'Slowness over 24-inch interval' | mediana=113.2 faixa=[51.7, 155.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF1 | 0_152400B1 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF1 | 0_152400B1 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF1 | 0_152400B1 | TT.I [ms] 'Integrated traveltime from acoustic slowness' | mediana=218.9 faixa=[0.0, 456.6] | faixa cisalhante ou formacao muito lenta (>=150 us/ft): verificar
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF2 | 0_152400B1 | DT24.I [us/ft] 'Slowness over 24-inch interval' | mediana=104.5 faixa=[66.3, 119.6] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF2 | 0_152400B1 | TFWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF2 | 0_152400B1 | TNWV01 [] 'Acoustic multiplexed waveform' | mediana=nan faixa=[nan, nan] | nan
+- 3-brsa-1251-ses_17_combo-7138.dlis | LF2 | 0_152400B1 | TT.I [ms] 'Integrated traveltime from acoustic slowness' | mediana=22.3 faixa=[0.0, 44.9] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_ewr-7147.dlis | LF0 | 50 | ACAL [in] 'ACAL/Acoustic Caliper' | mediana=12.4 faixa=[10.7, 13.4] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_ewr-7147.dlis | LF0 | 50 | DTC [uspf] 'DTC/Compressional Slowness Processed' | mediana=83.9 faixa=[54.9, 104.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_ewr-7147.dlis | LF0 | 50 | DTCSEMB [NONE] 'DTCSEMB/Compressional Coherence' | mediana=0.6 faixa=[0.0, 0.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_12_ewr-7147.dlis | LF0 | 50 | TTIC [mS] 'TTIC/Compressional Integrated Travel Time' | mediana=0.0 faixa=[0.0, 2.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_ewr-7149.dlis | LF0 | 50 | DTC [uspf] 'DTC/Compressional Slowness Processed' | mediana=112.8 faixa=[74.8, 146.5] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_ewr-7149.dlis | LF0 | 50 | DTCSEMB [NONE] 'DTCSEMB/Compressional Coherence' | mediana=0.9 faixa=[0.1, 1.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_17_ewr-7149.dlis | LF0 | 50 | TTIC [mS] 'TTIC/Compressional Travel Time First Arrival' | mediana=0.0 faixa=[0.0, 2.0] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_8_ewr-7148.dlis | LF0 | 50 | ACAL [in] 'ACAL/Acoustic Caliper' | mediana=8.4 faixa=[8.3, 11.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_8_ewr-7148.dlis | LF0 | 50 | DTC [uspf] 'DTC/Compressional Slowness Processed' | mediana=77.6 faixa=[52.1, 87.7] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_8_ewr-7148.dlis | LF0 | 50 | DTCSEMB [NONE] 'DTCSEMB/Comnpressional Coherence' | mediana=0.6 faixa=[0.3, 0.8] | faixa compressional (<150 us/ft)
+- 3-brsa-1251-ses_8_ewr-7148.dlis | LF0 | 50 | TTIC [mS] 'TTIC/Compressional Integrated Travel Time' | mediana=0.0 faixa=[0.0, 2.0] | faixa compressional (<150 us/ft)
+
+== CASAMENTO COM O DT DO CONJUNTO DE DADOS (melhores por poco) ==
+* 1-BRSA-1013-SES
+    1-brsa-1013-ses_raw.dlis | LF0 | 0_152400B2 | DT24.I [us/ft] fator=as-is desloc=-0.00 m | dentro de 0.05: 16.3% | dentro de 0.5: 54.9% | med|dif|=0.427 | corr=0.9968
+    1-brsa-1013-ses_raw.dlis | LF1 | 0_152400B2 | DT24.I [us/ft] fator=as-is desloc=+0.30 m | dentro de 0.05: 1.4% | dentro de 0.5: 9.3% | med|dif|=3.247 | corr=0.7423
+    1-brsa-1013-ses_lwd2.dlis | LF0 | 50 | DTC [uspf] fator=as-is desloc=-1.05 m | dentro de 0.05: 1.1% | dentro de 0.5: 7.9% | med|dif|=3.835 | corr=0.7875
+    1-brsa-1013-ses_raw.dlis | LF1 | 0_152400B2 | TT.I [ms] fator=x3.2808 (us/ft->us/m) desloc=-2.45 m | dentro de 0.05: 0.4% | dentro de 0.5: 0.6% | med|dif|=37.724 | corr=-0.1542
+    1-brsa-1013-ses_raw.dlis | LF0 | 0_152400B2 | TT.I [ms] fator=as-is desloc=+2.70 m | dentro de 0.05: 0.3% | dentro de 0.5: 1.1% | med|dif|=47.323 | corr=0.6337
+* 3-BRSA-1244-SES
+    3-brsa-1244-ses_12_quadstac.dlis | LF0 | 1 | DTC [] fator=as-is desloc=-0.00 m | dentro de 0.05: 100.0% | dentro de 0.5: 100.0% | med|dif|=0.001 | corr=1.0000
+    3-brsa-1244-ses_12_quadstac.dlis | LF1 | 1 | DTC [] fator=as-is desloc=-4.95 m | dentro de 0.05: 4.2% | dentro de 0.5: 39.1% | med|dif|=0.688 | corr=0.9341
+    3-brsa-1244-ses_12_omri.dlis | LF1 | 1 | ACCQ [] fator=x3.2808 (us/ft->us/m) desloc=+3.85 m | dentro de 0.05: 0.0% | dentro de 0.5: 0.0% | med|dif|=52.344 | corr=-0.0186
+    3-brsa-1244-ses_12_omri.dlis | LF1 | 1 | ACCZ [] fator=x3.2808 (us/ft->us/m) desloc=+3.85 m | dentro de 0.05: 0.0% | dentro de 0.5: 0.0% | med|dif|=52.346 | corr=-0.0193
+    3-brsa-1244-ses_12_cast1.dlis | LF1 | 1 | ACCQ [] fator=x3.2808 (us/ft->us/m) desloc=-2.35 m | dentro de 0.05: 0.0% | dentro de 0.5: 0.0% | med|dif|=54.802 | corr=-0.0141
+* 3-BRSA-1251-SES
+    3-brsa-1251-ses_12_xmac-7137.dlis | LF0 | 0_152400B1 | DT24QI [us/ft] fator=as-is desloc=-0.10 m | dentro de 0.05: 32.8% | dentro de 0.5: 96.3% | med|dif|=0.085 | corr=0.9998
+    3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | DT24QI [us/ft] fator=as-is desloc=-0.10 m | dentro de 0.05: 3.5% | dentro de 0.5: 33.7% | med|dif|=0.793 | corr=0.9689
+    3-brsa-1251-ses_12_ewr-7147.dlis | LF0 | 50 | DTC [uspf] fator=as-is desloc=-2.35 m | dentro de 0.05: 1.4% | dentro de 0.5: 10.9% | med|dif|=2.653 | corr=0.8470
+    3-brsa-1251-ses_12_xmac-7137.dlis | LF1 | 0_152400B1 | RBXEQI [deg] fator=x0.3048 (us/m->us/ft) desloc=-3.85 m | dentro de 0.05: 0.6% | dentro de 0.5: 2.0% | med|dif|=18.502 | corr=0.4282
+    3-brsa-1251-ses_12_gxpl-7136.dlis | LF1 | 0_005080B0 | ACP1B [pF] fator=x3.2808 (us/ft->us/m) desloc=+0.90 m | dentro de 0.05: 0.5% | dentro de 0.5: 0.5% | med|dif|=55.322 | corr=0.0429
