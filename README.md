@@ -13,7 +13,7 @@ This repository accompanies a **doctoral research project**, not a single articl
 | 2. Geological diagnosis | Eight hypotheses (H1–H8) linking prediction error to geological and petrophysical factors; analysis of the low-performing wells | notebooks `13`, `14` |
 | 3. Revision with nested validation | Hyperparameter search repeated inside every held-out well; statistical comparison with equivalence margins; mixed-effects models; sensitivity analyses | `scripts/revision/`, notebooks `13b`, `15`, `16`; `results/revision/` |
 
-Part of this work is described in a manuscript under peer review. Further studies of the thesis will be added to the same repository. Each stage keeps its own results folder, and the original (single-search) results are preserved next to the revised ones.
+Part of this work is published in *Applied Computing and Geosciences* (Brunetta and Aquino, 2027; [doi:10.1016/j.acags.2026.100440](https://doi.org/10.1016/j.acags.2026.100440)). Further studies of the thesis will be added to the same repository. Each stage keeps its own results folder, and the original (single-search) results are preserved next to the revised ones.
 
 **Related repository (first article of the thesis):** [`rbrunetta/sonic-log-prediction`](https://github.com/rbrunetta/sonic-log-prediction) holds the code, data and results of the first article, which compares XGBoost, Random Forest and Ridge Regression under LOWO validation. That repository uses a different well selection (28 wells, summarized by the median R²), so its numbers are not directly comparable with the ones reported here (27 wells, mean R²). Ridge results in this repository are an additional baseline under the 27-well protocol.
 
@@ -169,7 +169,23 @@ If you use this code or data, please cite the repository (see also `CITATION.cff
 }
 ```
 
-The first article of the thesis has its own repository ([`rbrunetta/sonic-log-prediction`](https://github.com/rbrunetta/sonic-log-prediction)); cite it when using the 28-well XGBoost/Random Forest/Ridge benchmark. References to the peer-reviewed articles will be added here once they are published.
+The first article of the thesis has its own repository ([`rbrunetta/sonic-log-prediction`](https://github.com/rbrunetta/sonic-log-prediction)); cite it when using the 28-well XGBoost/Random Forest/Ridge benchmark. The nested-validation benchmark and the geological diagnosis (stages 2 and 3) are described in the following article, which should be cited when using these results:
+
+```bibtex
+@article{brunetta2027multialgorithm,
+  author  = {Brunetta, Rodrigo and Aquino, Carolina Danielski},
+  title   = {Multi-algorithm benchmark for compressional sonic log prediction in the Sergipe-Alagoas Basin: A hypothesis-driven diagnosis of model failure},
+  journal = {Applied Computing and Geosciences},
+  volume  = {33},
+  pages   = {100440},
+  year    = {2027},
+  doi     = {10.1016/j.acags.2026.100440}
+}
+```
+
+Brunetta, R., Aquino, C.D., 2027. Multi-algorithm benchmark for compressional sonic log prediction in the Sergipe-Alagoas Basin: A hypothesis-driven diagnosis of model failure. Applied Computing and Geosciences 33, 100440. https://doi.org/10.1016/j.acags.2026.100440
+
+The article is open access (CC BY-NC-ND 4.0). Notes on the sonic curves of the LAS files are in [`data/raw/LAS/README.md`](data/raw/LAS/README.md).
 
 ## License
 

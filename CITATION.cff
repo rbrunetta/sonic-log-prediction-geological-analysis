@@ -42,3 +42,16 @@ references:
       - family-names: "Aquino"
         given-names: "Carolina Danielski"
     url: "https://github.com/rbrunetta/sonic-log-prediction"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Brunetta"
+      given-names: "Rodrigo"
+    - family-names: "Aquino"
+      given-names: "Carolina Danielski"
+  title: "Multi-algorithm benchmark for compressional sonic log prediction in the Sergipe-Alagoas Basin: A hypothesis-driven diagnosis of model failure"
+  journal: "Applied Computing and Geosciences"
+  volume: 33
+  start: 100440
+  year: 2027
+  doi: "10.1016/j.acags.2026.100440"
